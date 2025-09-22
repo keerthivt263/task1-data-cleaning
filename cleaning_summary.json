@@ -1,0 +1,37 @@
+{
+  "rows_before": 8807,
+  "rows_after": 8807,
+  "duplicates_removed": 0,
+  "missing_summary": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 0,
+    "cast": 0,
+    "country": 0,
+    "date_added": 98,
+    "release_year": 0,
+    "rating": 0,
+    "duration": 3,
+    "listed_in": 0,
+    "description": 0,
+    "duration_value": 3,
+    "duration_unit": 3
+  },
+  "columns": [
+    "show_id",
+    "type",
+    "title",
+    "director",
+    "cast",
+    "country",
+    "date_added",
+    "release_year",
+    "rating",
+    "duration",
+    "listed_in",
+    "description",
+    "duration_value",
+    "duration_unit"
+  ]
+}
